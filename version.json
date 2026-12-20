@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: crash hardening and the selection fixes. The first tick now speaks its whole sentence once, with no doubled name."
+  "notes": "Build 1: crash hardening and the selection fixes. Ticking a file speaks its state, the file name and the count."
 }
