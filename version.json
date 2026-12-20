@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "3",
+  "versionCode": 1,
+  "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 3: update prompt and Cancel focus fixes, faster checks, lower battery and storage use."
+  "notes": "Build 1: full rebuild with all fixes and a corrected TalkBack order in the selection bar."
 }
