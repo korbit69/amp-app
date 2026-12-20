@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: first file selected now says \"one selected\", and the player's Select button moves focus to that file instead of the Cancel button."
+  "notes": "Build 1: crash hardening. A missing, unreadable or corrupt file, a revoked permission, a failed update check or download, and an unexpected error now show a clear spoken message instead of closing the app."
 }
