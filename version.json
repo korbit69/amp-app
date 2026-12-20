@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: crash hardening and the selection fixes. Leaving selection from the player now lands on the playing song's title, and a finished rename puts the cursor back on the renamed file."
+  "notes": "Build 1: crash hardening and the selection fixes. Leaving selection from the player lands on the playing song's title, a finished rename puts the cursor back on the renamed file, and follow-up announcements wait one second."
 }
