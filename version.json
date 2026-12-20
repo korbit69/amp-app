@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: conventional player controls with the swipe order kept as Previous, Rewind, Play/Pause, Forward, Next. No control can sit off-screen, no label is cut at large font sizes, and selection counts and track changes are spoken."
+  "notes": "Build 1: Settings row now reads Set AMP as a Default Media Player. Conventional player controls with the swipe order kept as Previous, Rewind, Play/Pause, Forward, Next. No control off-screen, no label cut, selection counts and track changes spoken."
 }
