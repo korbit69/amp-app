@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: choosing Always no longer opens another audio file; setting AMP as default leaves playback untouched."
+  "notes": "Build 1: the default-player row no longer uses any of his files, nothing plays when Always is chosen, and focus returns to that row."
 }
