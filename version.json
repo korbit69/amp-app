@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: default-player probe is a 254 byte silent clip that is never played; nothing starts when Always is chosen and focus returns to the row."
+  "notes": "Build 1: default-player probe is a 209 byte silent frame with no metadata, unreadable to other apps, and verified against tampering."
 }
