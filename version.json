@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: crash hardening. A missing, unreadable or corrupt file, a revoked permission, a failed update check or download, and an unexpected error now show a clear spoken message with a Close button instead of closing the app."
+  "notes": "Build 1: crash hardening. Every failure now opens a popup that waits for him, with Close returning focus to where he was, and the crash popup offers Restart or Close. No error message can flash past any more."
 }
