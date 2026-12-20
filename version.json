@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: notification when a new version is found, Unselect All keeps focus in the selection bar, ask-once permissions, and the already-default popup with no title."
+  "notes": "Build 1: full-screen update popup on every screen, notification only outside the app, Unselect All returns focus to Select."
 }
