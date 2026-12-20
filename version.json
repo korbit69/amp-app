@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: selection bar is now two fixed rows with no horizontal scrolling, so no control can sit off-screen and TalkBack cannot skip Select All."
+  "notes": "Build 1: no control can sit off-screen and no label is cut off at large font sizes. Selection bar and top bar are fixed rows, transport controls sit in two rows, and long file names wrap."
 }
