@@ -2,5 +2,5 @@
   "versionCode": 3,
   "versionName": "3",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 3: Select All and Unselect All are announced, plain version number."
+  "notes": "Build 3: update prompt and Cancel focus fixes, faster checks, lower battery and storage use."
 }
