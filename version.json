@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: crash hardening and the selection fixes. Ticking a file now speaks one sentence with its name and the count, and unticking the playing file returns to the player's Select button."
+  "notes": "Build 1: crash hardening and the selection fixes. Ticking a file speaks one sentence with its name and the count, and unticking the last file keeps the cursor on that file and says its name again."
 }
