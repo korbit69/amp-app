@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: full rebuild with all fixes and a corrected TalkBack order in the selection bar."
+  "notes": "Build 1: selection bar is now two fixed rows with no horizontal scrolling, so no control can sit off-screen and TalkBack cannot skip Select All."
 }
