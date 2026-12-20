@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: the already-default popup has no title, and focus starts on its message. Settings row reads Set AMP as a Default Media Player. Conventional player controls with the swipe order kept as Previous, Rewind, Play/Pause, Forward, Next."
+  "notes": "Build 1: each permission is asked once and never again; the app says once where to enable it in App info. The already-default popup has no title and focuses its message."
 }
