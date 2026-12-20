@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: default-player probe is a 209 byte silent frame with no metadata, unreadable to other apps, and verified against tampering."
+  "notes": "Build 1: probe file is rebuilt from the signed asset on every use and can never appear in any list, share or backup."
 }
