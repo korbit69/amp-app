@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: update check on every return to the foreground, full-screen popup everywhere, no update notification."
+  "notes": "Build 1: choosing Always no longer opens another audio file; setting AMP as default leaves playback untouched."
 }
