@@ -2,5 +2,5 @@
   "versionCode": 1,
   "versionName": "1",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 1: the default-player row no longer uses any of his files, nothing plays when Always is chosen, and focus returns to that row."
+  "notes": "Build 1: default-player probe is a 254 byte silent clip that is never played; nothing starts when Always is chosen and focus returns to the row."
 }
