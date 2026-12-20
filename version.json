@@ -2,5 +2,5 @@
   "versionCode": 2,
   "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 2: selection wording, return to Home when nothing is selected, Rename disabled until changed, No internet message, faster update check, spoken message if the integrity check fails."
+  "notes": "Build 2: TalkBack fixes, No internet message, faster update check, All files access for delete and rename with audio/video-only guard."
 }
