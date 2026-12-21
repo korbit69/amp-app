@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "5",
+  "versionCode": 6,
+  "versionName": "6",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 5 (version 5): the app name AMP replaces Back on Home and the cursor lands on it when the app opens, cancelling an update no longer says 'Update failed', and the update download asks for the exact version and retries inside one tap."
+  "notes": "Build 6 (version 6): the Default player popup speaks only its message, update messages no longer speak the app name after them, and the update prompt stays open while downloading instead of sending the cursor back to Check Update."
 }
