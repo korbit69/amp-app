@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "4",
+  "versionCode": 5,
+  "versionName": "5",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 4 (version 4): the Default player popup no longer gives a double cursor sound. It moves no focus of its own; TalkBack lands on the message once. Also carries build 3: Cancel lands back on Check Update, the update download works on the first tap, and opening the app never shows an update prompt."
+  "notes": "Build 5 (version 5): the app name AMP replaces Back on Home and the cursor lands on it when the app opens, cancelling an update no longer says 'Update failed', and the update download asks for the exact version and retries inside one tap."
 }
