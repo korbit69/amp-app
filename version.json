@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "5",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-5.apk",
-  "notes": "Build 5 (version 5): faster update download, the Default player popup speaks only its message, update messages no longer speak the app name after them, and the update prompt stays open while downloading."
+  "versionCode": 6,
+  "versionName": "6",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-6.apk",
+  "notes": "Build 6 (version 6): the Default player notice now behaves like the no-update popup, a landing on a heading always speaks, and the update download is fast."
 }
