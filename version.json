@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "3",
+  "versionCode": 4,
+  "versionName": "4",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 3 (version 3): Cancel in the update prompt lands back on Check Update instead of a blank screen, the update download starts on the first tap, and opening the app no longer shows any update prompt. Check Update is the only way to see one."
+  "notes": "Build 4 (version 4): the Default player popup no longer gives a double cursor sound. It moves no focus of its own; TalkBack lands on the message once. Also carries build 3: Cancel lands back on Check Update, the update download works on the first tap, and opening the app never shows an update prompt."
 }
