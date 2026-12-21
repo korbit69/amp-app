@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "2",
+  "versionCode": 3,
+  "versionName": "3",
   "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp.apk",
-  "notes": "Build 2 (version 2): tapping Default when AMP is already the default player now lands the cursor once, on the popup that says AMP is already set as default. Every focus fix from build 1 is unchanged."
+  "notes": "Build 3 (version 3): Cancel in the update prompt lands back on Check Update instead of a blank screen, the update download starts on the first tap, and opening the app no longer shows any update prompt. Check Update is the only way to see one."
 }
