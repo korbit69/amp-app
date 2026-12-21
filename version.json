@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "7",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-7.apk",
-  "notes": "Build 7 (version 7): the list heading is always spoken, the app opens with the cursor on the AMP label, and the update download is fast."
+  "versionCode": 8,
+  "versionName": "8",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-8.apk",
+  "notes": "Build 8 (version 8): the list heading is read by TalkBack itself, the app opens with the cursor on the AMP label, and the update download is fast."
 }
