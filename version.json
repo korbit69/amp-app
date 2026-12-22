@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "11",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-11.apk",
-  "notes": "Version 11. Built on version 9, which worked on his phone, plus two changes: the Background play, Seek slider, Double tap to seek and Theme dropdowns now restore the cursor to the dropdown after a pick the way Short already did, and Cancel on a Rename or Delete prompt lands on the media type heading and reads it. The change that froze version 10 is removed."
+  "versionCode": 12,
+  "versionName": "12",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-12.apk",
+  "notes": "Version 12. Opening the app from cold now lands once on the app name and says it once, with no stop on the media type heading first. Coming back from Home keeps the cursor where it was."
 }
