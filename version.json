@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "8",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-8.apk",
-  "notes": "Version 8. Cancel from selection now lands on the heading for Audios the same way it does for All and Videos. Unselect All no longer adds an app announcement, so the heading is read by TalkBack itself. Picking in the media type dropdown leaves the cursor on the dropdown, and a swipe after a pick goes to the heading instead of the app name. The Settings dropdowns no longer leave the cursor on Back."
+  "versionCode": 9,
+  "versionName": "9",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-9.apk",
+  "notes": "Version 9. Cancel from selection puts the cursor on the media type heading and it is read, whatever is ticked, on one path for All, Audios and Videos. Picking in any dropdown leaves the cursor on that dropdown, so a swipe after a pick goes to the next control on its own: the media type heading on the main screen, the next option in Settings, never Back or the app name. The update download now shows its percentage in the dialog and reads it there while it runs, and the cursor moves onto that line once and stays. The cursor no longer jumps to Check for update."
 }
