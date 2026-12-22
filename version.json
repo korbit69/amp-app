@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "13",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-13.apk",
-  "notes": "Version 13. Opening Settings now lands on the Settings heading and says it, from the home screen and from the player, and one swipe forward reaches the Short dropdown."
+  "versionCode": 14,
+  "versionName": "14",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-14.apk",
+  "notes": "Version 14. Back out of Settings when it was opened from the player now lands on the playing song's title and says it, instead of the player's Back button."
 }
