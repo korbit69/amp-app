@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "10",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-10.apk",
-  "notes": "Version 10. Picking in any dropdown now leaves the cursor on that dropdown every time, including picking the value that is already selected, so a swipe after a pick goes to the next control: the media type heading on the main screen, the next option in Settings. Background play, Seek slider, Double tap to seek and Theme now behave like the Short dropdown. Cancel on a Rename or Delete prompt lands on the media type heading and reads it. Only the agreed audio and video formats are listed."
+  "versionCode": 11,
+  "versionName": "11",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-11.apk",
+  "notes": "Version 11. Built on version 9, which worked on his phone, plus two changes: the Background play, Seek slider, Double tap to seek and Theme dropdowns now restore the cursor to the dropdown after a pick the way Short already did, and Cancel on a Rename or Delete prompt lands on the media type heading and reads it. The change that froze version 10 is removed."
 }
