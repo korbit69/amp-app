@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "7",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-7.apk",
-  "notes": "Version 7 (versionCode 9): rebuilt from the version 6 source. Opening the app lands on AMP once. Delete and Rename Cancel no longer add AMP after the heading or the song title. The Audios heading is now read by TalkBack itself."
+  "versionCode": 8,
+  "versionName": "8",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-8.apk",
+  "notes": "Version 8. Cancel from selection now lands on the heading for Audios the same way it does for All and Videos. Unselect All no longer adds an app announcement, so the heading is read by TalkBack itself. Picking in the media type dropdown leaves the cursor on the dropdown, and a swipe after a pick goes to the heading instead of the app name. The Settings dropdowns no longer leave the cursor on Back."
 }
