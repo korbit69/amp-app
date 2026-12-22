@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "16",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-16.apk",
-  "notes": "Version 16. The Default media player option shows the already-set message again when AMP really is the default, and still opens Open with when it is not. The list heading is a heading again. For the cold start test, the app no longer installs its focus delegate on that heading."
+  "versionCode": 17,
+  "versionName": "17",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-17.apk",
+  "notes": "Version 17. The Default media player option is back to the version 8 and 9 code exactly. The update dialog has no extra text line. Tapping Update no longer says Check update."
 }
