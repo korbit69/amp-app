@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "15",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-15.apk",
-  "notes": "Version 15. The Default media player option now asks Android whether AMP really is the default, so it opens the Open with chooser when it is not. The update download shows its progress in the dialog and the cursor stays on that line. The list heading is no longer marked as a heading, as a test for the cold start."
+  "versionCode": 16,
+  "versionName": "16",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-16.apk",
+  "notes": "Version 16. The Default media player option shows the already-set message again when AMP really is the default, and still opens Open with when it is not. The list heading is a heading again. For the cold start test, the app no longer installs its focus delegate on that heading."
 }
