@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "9",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-9.apk",
-  "notes": "Version 9. Cancel from selection puts the cursor on the media type heading and it is read, whatever is ticked, on one path for All, Audios and Videos. Picking in any dropdown leaves the cursor on that dropdown, so a swipe after a pick goes to the next control on its own: the media type heading on the main screen, the next option in Settings, never Back or the app name. The update download now shows its percentage in the dialog and reads it there while it runs, and the cursor moves onto that line once and stays. The cursor no longer jumps to Check for update."
+  "versionCode": 10,
+  "versionName": "10",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-10.apk",
+  "notes": "Version 10. Picking in any dropdown now leaves the cursor on that dropdown every time, including picking the value that is already selected, so a swipe after a pick goes to the next control: the media type heading on the main screen, the next option in Settings. Background play, Seek slider, Double tap to seek and Theme now behave like the Short dropdown. Cancel on a Rename or Delete prompt lands on the media type heading and reads it. Only the agreed audio and video formats are listed."
 }
