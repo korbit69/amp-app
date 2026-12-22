@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "12",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-12.apk",
-  "notes": "Version 12. Opening the app from cold lands once on the app name and says it once, with no stop on the media type heading first. Coming back from Home keeps the cursor where it was. Back out of Settings lands on the app name, and one swipe forward reaches the Settings button."
+  "versionCode": 13,
+  "versionName": "13",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-13.apk",
+  "notes": "Version 13. Opening Settings now lands on the Settings heading and says it, from the home screen and from the player, and one swipe forward reaches the Short dropdown."
 }
