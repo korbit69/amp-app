@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "14",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-14.apk",
-  "notes": "Version 14. Back out of Settings when it was opened from the player now lands on the playing song's title and says it, instead of the player's Back button."
+  "versionCode": 15,
+  "versionName": "15",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-15.apk",
+  "notes": "Version 15. The Default media player option now asks Android whether AMP really is the default, so it opens the Open with chooser when it is not. The update download shows its progress in the dialog and the cursor stays on that line. The list heading is no longer marked as a heading, as a test for the cold start."
 }
