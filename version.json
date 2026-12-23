@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "128",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-128.apk",
-  "notes": "Version 128. 1) Returning from Android's installer is silent: nothing of the app is said or focused. 2) The silent file handed to the set-default sheet has no name and no extension, for audio and for video, so no app shows one. 3) A file opened from another app returns to that app on Back, for audio and video alike. 4) Closing the app from recents stops playback, including playback that began in another app."
+  "versionCode": 129,
+  "versionName": "129",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-129.apk",
+  "notes": "Version 129. 1) Leaving a file opened from another app, back into that app, stops it at once. A single Back or Home still keeps playing, governed by the background-play option. 2) The Default popup sentences drop set as: AMP is already the default media player for audio and video. 3) The Default button now reads Set AMP as Default Media Player."
 }
