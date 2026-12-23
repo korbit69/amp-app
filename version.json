@@ -1,6 +1,6 @@
 {
-  "versionCode": 119,
-  "versionName": "119",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-119.apk",
-  "notes": "Version 119. The Default messages now use the same full-screen message the no-update notice uses, so the sentence is read once and the cursor stays on it. Everything else is as in 118."
+  "versionCode": 120,
+  "versionName": "120",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-120.apk",
+  "notes": "Version 120. 1) Cancelling the install now clears the Updating screen and puts the cursor back on Check update. 2) After an update the app opens on Home with the cursor on AMP, as before. 3) The Updating line is ours and stays live; the screen after it belongs to Android's own installer."
 }
