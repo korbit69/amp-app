@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "26",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-26.apk",
-  "notes": "Version 26. 1) The Default media player button now forces the phone's chooser even when another app already holds the audio default, so the sheet appears instead of that app playing something; the request carries the audio type only, with no file. 2) A file played from another app now marks its row in the list as playing straight away, instead of only after opening the player and coming back."
+  "versionCode": 27,
+  "versionName": "27",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-27.apk",
+  "notes": "Version 27. The Default media player button now forces the phone's chooser around a real audio file that already exists on the phone, so the sheet appears even when another app holds the audio default, and it lists the media players. If the phone has no audio file it asks by audio type instead, and if nothing can handle that it says no audio app is available. Nothing of AMP's own is handed over, and nothing is opened outside the sheet."
 }
