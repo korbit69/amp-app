@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "24",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-24.apk",
-  "notes": "Version 24. The already-default popup now needs two answers to agree: Android's preferred-handler record for audio says AMP, and asking the phone about a real audio file also comes back as AMP. If either disagrees, including after the default is cleared from App info, the Open with sheet opens as before."
+  "versionCode": 25,
+  "versionName": "25",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-25.apk",
+  "notes": "Version 25. The Default media player button no longer hands any file to anyone: when AMP is not the default it asks the system for the audio type alone, so the sheet lists only apps that handle audio and no file is passed. If the phone can name no audio handler at all it falls back to a real audio file already on the device. The already-default check is unchanged."
 }
