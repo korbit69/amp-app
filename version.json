@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "27",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-27.apk",
-  "notes": "Version 27. The Default media player button now forces the phone's chooser around a real audio file that already exists on the phone, so the sheet appears even when another app holds the audio default, and it lists the media players. If the phone has no audio file it asks by audio type instead, and if nothing can handle that it says no audio app is available. Nothing of AMP's own is handed over, and nothing is opened outside the sheet."
+  "versionCode": 28,
+  "versionName": "28",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-28.apk",
+  "notes": "Version 28. 1) The Default media player option now asks \"Which do you want to make default?\" with a dropdown of All, Audios and Videos starting on All, and a Set Default button that opens the phone's own Open with sheet. 2) When nothing is set as default the sheet is the phone's normal one, with its title and its Just once and Always choices; only when another app already holds that default is the sheet forced open."
 }
