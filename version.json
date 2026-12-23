@@ -1,6 +1,6 @@
 {
-  "versionCode": 127,
-  "versionName": "127",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-127.apk",
-  "notes": "Version 127. 1) Back lands on the file that is playing, including a file opened from another app, which now has its own row in the list and reads as playing; tapping it resumes instead of starting over. 2) Choosing another app in the set-default sheet returns to the Default option instead of following into that app. 3) No identifier is shown or read anywhere in the default flow. 4) The set-default check asks about the same file every time, so the first render matches the second."
+  "versionCode": 128,
+  "versionName": "128",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-128.apk",
+  "notes": "Version 128. 1) Returning from Android's installer is silent: nothing of the app is said or focused. 2) The silent file handed to the set-default sheet has no name and no extension, for audio and for video, so no app shows one. 3) A file opened from another app returns to that app on Back, for audio and video alike. 4) Closing the app from recents stops playback, including playback that began in another app."
 }
