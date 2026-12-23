@@ -1,6 +1,6 @@
 {
-  "versionCode": 124,
-  "versionName": "124",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-124.apk",
-  "notes": "Version 124. 1) All now sets both kinds: the audio sheet, then the video sheet, one after the other, and only when neither kind has a default. 2) After a download it says \"Update downloaded\" and the Update/Cancel dialog opens by itself; \"Updating\" appears only after your Update tap. 3) A kind the system resolves to an app you never chose for it no longer counts as held, so that state offers the free kind instead of a Close-only message."
+  "versionCode": 125,
+  "versionName": "125",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-125.apk",
+  "notes": "Version 125. 1) The Default screen speaks its own sentence before the dropdown, and the cursor stays on it. 2) The sheet is handed a tiny silent file of the app's own, so no app you pick starts playing anything of yours. 3) After the sheet, the cursor lands on the Default option."
 }
