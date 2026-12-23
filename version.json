@@ -1,6 +1,6 @@
 {
-  "versionCode": 121,
-  "versionName": "121",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-121.apk",
-  "notes": "Version 121. 1) The one-kind-held message now uses the same full-screen message as the others, so it is read once, with the dropdown fixed to the free kind and Set Default under it. 2) No download percentage can be spoken after the download has finished."
+  "versionCode": 122,
+  "versionName": "122",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-122.apk",
+  "notes": "Version 122. The open question, \"Which do you want to make default?\", now uses the same full-screen message as the other two Default states: read once, the cursor stays on it, and the dropdown and Set Default sit under it. All three states now behave the same."
 }
