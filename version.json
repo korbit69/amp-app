@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "40",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-40.apk",
-  "notes": "Version 40. The message popup now speaks its message once: the message takes the focus itself, and the second focus request that made it repeat and made the cursor jump is gone. Nothing else changed from 39."
+  "versionCode": 115,
+  "versionName": "115",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-115.apk",
+  "notes": "Version 115. The message popup now speaks its message once, with nothing taking the focus away from the window's own reading. The version number is now the real build count. Nothing else changed."
 }
