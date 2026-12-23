@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "39",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-39.apk",
-  "notes": "Version 39. 1) Tapping Default now opens with the cursor on the message line and keeps it there; the dropdown no longer takes the cursor. 2) After picking from the dropdown, only Set Default is spoken; the message line is no longer repeated. 3) The Default dialog uses your five sentences, with the holder's own app name read from the phone."
+  "versionCode": 40,
+  "versionName": "40",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-40.apk",
+  "notes": "Version 40. The message popup now speaks its message once: the message takes the focus itself, and the second focus request that made it repeat and made the cursor jump is gone. Nothing else changed from 39."
 }
