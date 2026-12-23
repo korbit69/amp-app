@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "129",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-129.apk",
-  "notes": "Version 129. 1) Leaving a file opened from another app, back into that app, stops it at once. A single Back or Home still keeps playing, governed by the background-play option. 2) The Default popup sentences drop set as: AMP is already the default media player for audio and video. 3) The Default button now reads Set AMP as Default Media Player."
+  "versionCode": 130,
+  "versionName": "130",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-130.apk",
+  "notes": "Version 130. Coming back from Android's installer no longer reads the Check update button: the landing is silent, so the app says nothing of its own when he taps Update. Nothing else changed from 129."
 }
