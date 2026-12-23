@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "118",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-118.apk",
-  "notes": "Version 118. The update check asks every time now: the remembered answer can only offer an update it already confirmed, never say there is none. Everything else is as in 117."
+  "versionCode": 119,
+  "versionName": "119",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-119.apk",
+  "notes": "Version 119. The Default messages now use the same full-screen message the no-update notice uses, so the sentence is read once and the cursor stays on it. Everything else is as in 118."
 }
