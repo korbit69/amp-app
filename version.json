@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "21",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-21.apk",
-  "notes": "Version 21. The default media player check now asks the phone about a real media file that already exists on it, instead of about AMP's own probe file, which only AMP could answer for. When AMP is the default the popup says so; when it is not, the Open with list opens. The version 20 diagnostic line is removed."
+  "versionCode": 22,
+  "versionName": "22",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-22.apk",
+  "notes": "Version 22. 1) The default media player check now asks the phone about a real media file that already exists on it, instead of about AMP's own probe file, which only AMP could answer for; it asks audio and video separately. 2) The Set AMP as a Default Media Player sheet now offers AMP for video as well as audio. 3) Unselect All on the Home screen says All unselected first, then the heading. 4) The version 20 diagnostic line is removed."
 }
