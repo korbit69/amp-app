@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "23",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-23.apk",
-  "notes": "Version 23. 1) The default media player sheet is back to the version 21 intent, so only real media players are offered again. 2) Whether AMP is already the default is now asked of Android's own preferred-handler record instead of being inferred from a resolve, with the real-file question as fallback."
+  "versionCode": 24,
+  "versionName": "24",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-24.apk",
+  "notes": "Version 24. The already-default popup now needs two answers to agree: Android's preferred-handler record for audio says AMP, and asking the phone about a real audio file also comes back as AMP. If either disagrees, including after the default is cleared from App info, the Open with sheet opens as before."
 }
