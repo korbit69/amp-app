@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "116",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-116.apk",
-  "notes": "Version 116. The message popup now keeps the cursor on the message after it is read, and Close is reached only by swiping to it. Nothing else changed."
+  "versionCode": 117,
+  "versionName": "117",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-117.apk",
+  "notes": "Version 117. 1) The Close-only popups are their own plain dialog now: the sentence is read once and the cursor stays on it. 2) Both seek dropdowns offer 20 second in place of 15 second, and a phone still set to 15 lands on 20. 3) An Updating line now shows while the system installer runs, and the install no longer freezes the screen."
 }
