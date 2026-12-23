@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "17",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-17.apk",
-  "notes": "Version 17. The Default media player option is back to the version 8 and 9 code exactly. The update dialog has no extra text line. Tapping Update no longer says Check update."
+  "versionCode": 18,
+  "versionName": "18",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-18.apk",
+  "notes": "Version 18. The home screen layout and the list heading are back to exactly what version 7 had, which is the build where the app opened straight onto the app name and the Default media player option detected the default correctly."
 }
