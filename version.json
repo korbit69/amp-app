@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "28",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-28.apk",
-  "notes": "Version 28. 1) The Default media player option now asks \"Which do you want to make default?\" with a dropdown of All, Audios and Videos starting on All, and a Set Default button that opens the phone's own Open with sheet. 2) When nothing is set as default the sheet is the phone's normal one, with its title and its Just once and Always choices; only when another app already holds that default is the sheet forced open."
+  "versionCode": 29,
+  "versionName": "29",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-29.apk",
+  "notes": "Version 29. Check update now asks GitHub for version.json with a timestamp on the address and with cache-busting request headers, so a version published a moment ago is seen straight away instead of minutes later. The download address of the APK itself is unchanged."
 }
