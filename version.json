@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "38",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-38.apk",
-  "notes": "Version 38. 1) The message popup now opens with the cursor on the message itself; Close is reached only by swiping. 2) Choosing AMP from the Open with sheet and tapping Always no longer opens or plays the file: the app returns to its own Default option. 3) The \"already set\" popup now appears only when AMP holds both audio and video; when AMP holds one kind it says which one and what the other kind is doing. 4) Every holder is named by its own app name, read from the system, and a free kind is said to be free and takeable."
+  "versionCode": 39,
+  "versionName": "39",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-39.apk",
+  "notes": "Version 39. 1) Tapping Default now opens with the cursor on the message line and keeps it there; the dropdown no longer takes the cursor. 2) After picking from the dropdown, only Set Default is spoken; the message line is no longer repeated. 3) The Default dialog uses your five sentences, with the holder's own app name read from the phone."
 }
