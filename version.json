@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "115",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-115.apk",
-  "notes": "Version 115. The message popup now speaks its message once, with nothing taking the focus away from the window's own reading. The version number is now the real build count. Nothing else changed."
+  "versionCode": 116,
+  "versionName": "116",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-116.apk",
+  "notes": "Version 116. The message popup now keeps the cursor on the message after it is read, and Close is reached only by swiping to it. Nothing else changed."
 }
