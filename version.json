@@ -1,6 +1,6 @@
 {
-  "versionCode": 125,
-  "versionName": "125",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-125.apk",
-  "notes": "Version 125. 1) The Default screen speaks its own sentence before the dropdown, and the cursor stays on it. 2) The sheet is handed a tiny silent file of the app's own, so no app you pick starts playing anything of yours. 3) After the sheet, the cursor lands on the Default option."
+  "versionCode": 126,
+  "versionName": "126",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-126.apk",
+  "notes": "Version 126. 1) Back from the player lands on the row that is playing, including a file opened from another app, and tapping that row resumes it instead of starting over. 2) The download goes straight to Android's own installer again; the extra Update downloaded step is gone. 3) The Default option no longer speaks the dropdown's value."
 }
