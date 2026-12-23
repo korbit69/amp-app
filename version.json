@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "30",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-30.apk",
-  "notes": "Version 30. 1) The dropdown in the \"Which do you want to make default?\" question no longer speaks its value before the question. 2) After choosing from that dropdown the cursor moves to Set Default. 3) While an update downloads, the Update and Cancel buttons are no longer on the screen; only the progress line is."
+  "versionCode": 31,
+  "versionName": "31",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-31.apk",
+  "notes": "Version 31. 1) The question \"Which do you want to make default?\" now keeps the cursor on itself instead of jumping to the dropdown. 2) After choosing in the dropdown the cursor goes to Set Default and only Set Default is spoken. 3) The dialog now follows which media type another app already holds: if audio is taken the dropdown opens on Videos and is closed, if video is taken it opens on Audios and is closed, if both are taken the dialog says so, and if neither is taken the dropdown stays on All and is open."
 }
