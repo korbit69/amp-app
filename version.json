@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "120",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-120.apk",
-  "notes": "Version 120. 1) Cancelling the install now clears the Updating screen and puts the cursor back on Check update. 2) After an update the app opens on Home with the cursor on AMP, as before. 3) The Updating line is ours and stays live; the screen after it belongs to Android's own installer."
+  "versionCode": 121,
+  "versionName": "121",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-121.apk",
+  "notes": "Version 121. 1) The one-kind-held message now uses the same full-screen message as the others, so it is read once, with the dropdown fixed to the free kind and Set Default under it. 2) No download percentage can be spoken after the download has finished."
 }
