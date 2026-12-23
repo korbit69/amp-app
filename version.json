@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "32",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-32.apk",
-  "notes": "Version 32. 1) The question \"Which do you want to make default?\" now holds the cursor when the dialog opens, and the cursor no longer jumps to the dropdown. 2) After choosing in the dropdown only \"Set Default\" is spoken. 3) The dialog now really detects which media type another app already holds, by asking the phone about real audio and video types: if audio is taken the dropdown shows Videos and is closed, if video is taken it shows Audios and is closed, if both are taken the dialog says so, and if neither is taken it stays on All and is open. 4) While an update downloads, only \"Downloading update\" and its percentage remain; the title and both buttons leave the screen."
+  "versionCode": 33,
+  "versionName": "33",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-33.apk",
+  "notes": "Version 33. The update check asks GitHub for a fresh copy of version.json, and if that request fails for any reason it asks again the plain way, exactly as version 28 did, before it reports anything. A failed check and a genuine \"no update\" are already reported differently on the screen: a failed check says \"No internet\", only a real comparison says \"No update available\"."
 }
