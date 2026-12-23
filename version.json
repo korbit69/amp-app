@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "36",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-36.apk",
-  "notes": "Version 36. 1) Whether AMP is already the default is now decided by one answer only: which app a real media file on the phone resolves to. The \"already set\" popup no longer appears when another app holds it. 2) When another app already holds both audio and video, the dialog is just a message with a Close button, and nothing to set. 3) While an update downloads, the only thing on the screen and in the reading is \"Downloading update\" with its percentage. 4) The update check confirms a \"no update\" once through GitHub's own API before believing it."
+  "versionCode": 37,
+  "versionName": "37",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-37.apk",
+  "notes": "Version 37. 1) The app now tells Android it needs to see the other media players, which it never did before, so the question \"who opens this file\" no longer comes back as this app every time. 2) An answer of \"this app\" only counts as \"we are the default\" when another player is visible next to it. 3) One function decides the whole Default popup and one place picks its shape; the older detection paths are gone. 4) The update check remembers the API's answer for ten minutes, so repeated checks do not keep asking it."
 }
