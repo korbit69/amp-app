@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "29",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-29.apk",
-  "notes": "Version 29. Check update now asks GitHub for version.json with a timestamp on the address and with cache-busting request headers, so a version published a moment ago is seen straight away instead of minutes later. The download address of the APK itself is unchanged."
+  "versionCode": 30,
+  "versionName": "30",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-30.apk",
+  "notes": "Version 30. 1) The dropdown in the \"Which do you want to make default?\" question no longer speaks its value before the question. 2) After choosing from that dropdown the cursor moves to Set Default. 3) While an update downloads, the Update and Cancel buttons are no longer on the screen; only the progress line is."
 }
