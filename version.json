@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "126",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-126.apk",
-  "notes": "Version 126. 1) Back from the player lands on the row that is playing, including a file opened from another app, and tapping that row resumes it instead of starting over. 2) The download goes straight to Android's own installer again; the extra Update downloaded step is gone. 3) The Default option no longer speaks the dropdown's value."
+  "versionCode": 127,
+  "versionName": "127",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-127.apk",
+  "notes": "Version 127. 1) Back lands on the file that is playing, including a file opened from another app, which now has its own row in the list and reads as playing; tapping it resumes instead of starting over. 2) Choosing another app in the set-default sheet returns to the Default option instead of following into that app. 3) No identifier is shown or read anywhere in the default flow. 4) The set-default check asks about the same file every time, so the first render matches the second."
 }
