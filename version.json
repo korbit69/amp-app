@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "18",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-18.apk",
-  "notes": "Version 18. The home screen layout and the list heading are back to exactly what version 7 had, which is the build where the app opened straight onto the app name and the Default media player option detected the default correctly."
+  "versionCode": 19,
+  "versionName": "19",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-19.apk",
+  "notes": "Version 19. The media type dropdown is back to the exact code the version 7 build had, which is the build where opening the app went straight to the app name."
 }
