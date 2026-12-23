@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "117",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-117.apk",
-  "notes": "Version 117. 1) The Close-only popups are their own plain dialog now: the sentence is read once and the cursor stays on it. 2) Both seek dropdowns offer 20 second in place of 15 second, and a phone still set to 15 lands on 20. 3) An Updating line now shows while the system installer runs, and the install no longer freezes the screen."
+  "versionCode": 118,
+  "versionName": "118",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-118.apk",
+  "notes": "Version 118. The update check asks every time now: the remembered answer can only offer an update it already confirmed, never say there is none. Everything else is as in 117."
 }
