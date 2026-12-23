@@ -1,6 +1,6 @@
 {
   "versionCode": 20,
   "versionName": "20",
-  "apkUrl": "amp-20.apk",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-20.apk",
   "notes": "Version 20. 1) Unselect All says \"All unselected\" again, exactly as version 7 did, from Home and from the player. 2) Settings now shows one diagnostic line under the Default media player button reporting what the default-player check gets: the package the audio test file resolves to, the audio default, the video default, and whether AMP is the audio default. It reports only; it changes no behaviour."
 }
