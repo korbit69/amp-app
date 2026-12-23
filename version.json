@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "122",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-122.apk",
-  "notes": "Version 122. The open question, \"Which do you want to make default?\", now uses the same full-screen message as the other two Default states: read once, the cursor stays on it, and the dropdown and Set Default sit under it. All three states now behave the same."
+  "versionCode": 123,
+  "versionName": "123",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-123.apk",
+  "notes": "Version 123. The Default dropdown now announces itself and its value instead of reading the question line again. Nothing else changed."
 }
