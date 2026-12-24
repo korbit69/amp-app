@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "132",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-132.apk",
-  "notes": "Version 132. The one compiler warning that would have become an error in a future Kotlin release is fixed, with the explicit type argument the compiler asked for; the app behaves exactly as 131. Nothing else changed."
+  "versionCode": 133,
+  "versionName": "133",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-133.apk",
+  "notes": "Version 133. The silence for the way back from Android's installer now survives the return, so the Check update button is no longer read out about a second after Update is tapped. Nothing else changed from 132."
 }
