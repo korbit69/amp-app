@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "130",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-130.apk",
-  "notes": "Version 130. Coming back from Android's installer no longer reads the Check update button: the landing is silent, so the app says nothing of its own when he taps Update. Nothing else changed from 129."
+  "versionCode": 131,
+  "versionName": "131",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-131.apk",
+  "notes": "Version 131. The Default screen now reads the system's own record of the choice, for audio and for video, instead of inferring it from one media file on the phone, so it can no longer report a default as lost when it is not. Nothing else changed from 130."
 }
