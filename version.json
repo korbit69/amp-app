@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "133",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-133.apk",
-  "notes": "Version 133. The silence for the way back from Android's installer now survives the return, so the Check update button is no longer read out about a second after Update is tapped. Nothing else changed from 132."
+  "versionCode": 134,
+  "versionName": "134",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-134.apk",
+  "notes": "Version 134. One defect found by a full audit and fixed: deleting files on Android 10 could reach an Android 11 only call and crash instead of deleting. Nothing else changed from 133."
 }
