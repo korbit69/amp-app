@@ -1,6 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "137",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-137.apk",
-  "notes": "Version 137. The update source is pinned to exact addresses instead of a host list, so another repository on the same host is refused. R8 full mode is on. The button now says Update app."
+  "manifest": "eyJ2ZXJzaW9uQ29kZSI6MTM4LCJ2ZXJzaW9uTmFtZSI6IjEzOCIsImFwa1VybCI6Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9rb3JiaXQ2OS9hbXAtYXBwL21haW4vYW1wLTEzOC5hcGsiLCJzaGEyNTYiOiI0MjMxOGI0NWU5ZjA2NjQ3MTk1MDZkYmMxM2Y4ODJhNGFmZGU2M2ZlMzAxYjVhNWMzZGZhYWY4NTc5MTc4YmYzIiwibm90ZXMiOiJWZXJzaW9uIDEzOC4gVGhlIHVwZGF0ZSBtYW5pZmVzdCBpcyBzaWduZWQgd2l0aCB0aGUgcmVsZWFzZSBrZXkgYW5kIHZlcmlmaWVkIGluIHRoZSBhcHAgYmVmb3JlIGFueXRoaW5nIGluIGl0IGlzIHVzZWQ7IHRoZSBkb3dubG9hZCBtdXN0IG1hdGNoIHRoZSBTSEEtMjU2IGluc2lkZSBpdDsgb2xkZXIgdmVyc2lvbnMgYXJlIHJlZnVzZWQuIn0=",
+  "signature": "CwtpaMq6sQspDuxlmGqAcRsSsz8+SfVXR0xPAvyqXDk4aHB+QomAiZ69XdeVHE4nYdVlJRqMhVNCSVpnsU9Xe9TKh6YKnTU4ypPB6Rg3ZKhL4f9L5zztUGewhPKex00YpxHbUSW+OE7nrb/sRzyRkouuOPUXwk2M10hJgBLide+kexwNtxY719LfQuGi8K3dEX41dyerDeIES1QBcfm24YaajevbsbQo/dwojkXez7iSlciVI72Uy/3CTQfE8ZX7+ClAadd0zjGRh7YpLscvSxl8JD2gZQGQl8tC5yRqMHJL8OptCgfqRodh8F36GicKCHwkUp7kTyWAUHsW4I/gwYAUpypZXSeTQNj71MhaF3GPUvBvxehIi0FZOjsXZvx0sxyhxNAxYGnfdbIJ4D5jcyl18xfsx/hd+yXNA7tyCU6VufMLYtM61ioqeHoJEt7CttQ4hhE62jgvYFURLzbQDCQx1vvwl3B1AFSRS9WbTv0jOKzqPq2DhslyffeB30W6EKkkB7nH5HfYFQWZgdUyjUc3bpHB2+qWbSwzWZ+foE9wz32IZ0h9/Y0izEXwIfmqCKv39HwCvNmmXibW0Jw5Fx+T0Ow2ehaw3CWmbGNqv0N5MbSXXnj3I2dFKhmK6aRf/rgEz5u6lpG9TYQx0O9lT7vZyW36UKT4qLSjjOyyx8w=",
+  "versionCode": 138,
+  "versionName": "138",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-138.apk",
+  "notes": "Version 138. The update manifest is signed with the release key and verified in the app before anything in it is used; the download must match the SHA-256 inside it; older versions are refused."
 }
