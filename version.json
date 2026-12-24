@@ -1,6 +1,6 @@
 {
-  "versionCode": 131,
-  "versionName": "131",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-131.apk",
-  "notes": "Version 131. The Default screen now reads the system's own record of the choice, for audio and for video, instead of inferring it from one media file on the phone, so it can no longer report a default as lost when it is not. Nothing else changed from 130."
+  "versionCode": 132,
+  "versionName": "132",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-132.apk",
+  "notes": "Version 132. The one compiler warning that would have become an error in a future Kotlin release is fixed, with the explicit type argument the compiler asked for; the app behaves exactly as 131. Nothing else changed."
 }
