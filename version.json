@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "136",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-136.apk",
-  "notes": "Version 136. The update address is assembled in the native layer and is no longer written anywhere in the package; the app now checks that a downloaded archive carries its own signing certificate before installing it, and the native integrity check now really compares the certificate. A failed download says Download failed; Update failed is kept for the update stage."
+  "versionCode": 137,
+  "versionName": "137",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-137.apk",
+  "notes": "Version 137. The update source is pinned to exact addresses instead of a host list, so another repository on the same host is refused. R8 full mode is on. The button now says Update app."
 }
