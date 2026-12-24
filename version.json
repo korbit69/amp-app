@@ -1,6 +1,6 @@
 {
-  "versionCode": 134,
-  "versionName": "134",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-134.apk",
-  "notes": "Version 134. One defect found by a full audit and fixed: deleting files on Android 10 could reach an Android 11 only call and crash instead of deleting. Nothing else changed from 133."
+  "versionCode": 135,
+  "versionName": "135",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-135.apk",
+  "notes": "Version 135. Ten separate audit passes over the whole app. One defect fixed: a throwable escaping the update download loop could reach the crash guard and restart AMP over an update that had not downloaded, instead of reporting the download as failed. Nothing else changed from 134."
 }
