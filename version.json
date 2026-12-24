@@ -1,6 +1,6 @@
 {
-  "versionCode": 135,
-  "versionName": "135",
-  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-135.apk",
-  "notes": "Version 135. Ten separate audit passes over the whole app. One defect fixed: a throwable escaping the update download loop could reach the crash guard and restart AMP over an update that had not downloaded, instead of reporting the download as failed. Nothing else changed from 134."
+  "versionCode": 136,
+  "versionName": "136",
+  "apkUrl": "https://raw.githubusercontent.com/korbit69/amp-app/main/amp-136.apk",
+  "notes": "Version 136. The update address is assembled in the native layer and is no longer written anywhere in the package; the app now checks that a downloaded archive carries its own signing certificate before installing it, and the native integrity check now really compares the certificate. A failed download says Download failed; Update failed is kept for the update stage."
 }
